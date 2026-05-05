@@ -299,3 +299,5 @@ MIT
 ---
 
 **Built with ❤️ using React + Supabase**
+#   - c v f o r g e  
+ 
